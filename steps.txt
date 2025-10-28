@@ -1,0 +1,11 @@
+Step1 : npm init, npm i express, npm i mongoose, npm i nodemon
+
+Step 2: Create folders like models, views, routes etc
+
+Step 3: Make the schema and model in the models folders
+
+Step 4: Make the routes
+
+Step 5: Connect the database
+
+Step 6: Link everything ----- connectors->routes->main file
